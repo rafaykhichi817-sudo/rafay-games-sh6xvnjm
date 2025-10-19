@@ -1,0 +1,4 @@
+document.getElementById('playBtn').addEventListener('click', () => {
+  alert('Welcome to Rafay Games!');
+});
+>
